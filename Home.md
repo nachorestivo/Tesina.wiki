@@ -11,3 +11,5 @@ autónoma y en cualquier momento desde su casa, mejorando su experiencia y satis
 Además, facilitará a la manicurista la organización de su agenda, reduciendo errores y
 optimizando el tiempo de trabajo. La digitalización de este proceso es esencial para
 mantenerse competitivo en el mercado actual.
+
+## Testing
